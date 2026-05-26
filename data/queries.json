@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q1",
+    "label": "LangChain web search agent",
+    "query": "LangChain web search agent"
+  },
+  {
+    "id": "q2",
+    "label": "Web search in LangChain agent",
+    "query": "How to add web search to a LangChain agent"
+  },
+  {
+    "id": "q3",
+    "label": "Stale documentation in RAG",
+    "query": "How to prevent RAG from using outdated documentation"
+  },
+  {
+    "id": "q4",
+    "label": "SEO spam filtering",
+    "query": "How to filter SEO spam before feeding search results into an LLM"
+  },
+  {
+    "id": "q5",
+    "label": "Retrieval quality evaluation",
+    "query": "How to evaluate retrieval quality in RAG"
+  },
+  {
+    "id": "q6",
+    "label": "Source citation in RAG",
+    "query": "How to cite sources in RAG answers"
+  },
+  {
+    "id": "q7",
+    "label": "Internal docs + live web",
+    "query": "How to combine internal docs with live web retrieval"
+  },
+  {
+    "id": "q8",
+    "label": "Low-signal page detection",
+    "query": "How to detect low-signal pages in web-grounded RAG"
+  },
+  {
+    "id": "q9",
+    "label": "Evidence object structuring",
+    "query": "How to structure search results as evidence objects for LLMs"
+  },
+  {
+    "id": "q10",
+    "label": "Vector vs web search routing",
+    "query": "How should an AI agent choose between vector search and web search"
+  }
+]
